@@ -1,0 +1,237 @@
+{
+ "updated": "2026-12-01T05:29:26Z",
+ "players": [
+  {
+   "n": "1",
+   "pos": "GK",
+   "nat": "SUI",
+   "name": "Gregor Kobel",
+   "cap": false,
+   "ar": "جريجور كوبيل"
+  },
+  {
+   "n": "3",
+   "pos": "DF",
+   "nat": "GER",
+   "name": "Waldemar Anton",
+   "cap": false,
+   "ar": "والديمار أنتون"
+  },
+  {
+   "n": "4",
+   "pos": "DF",
+   "nat": "GER",
+   "name": "Nico Schlotterbeck",
+   "cap": false,
+   "ar": "نيكو شلوتربيك"
+  },
+  {
+   "n": "7",
+   "pos": "MF",
+   "nat": "ENG",
+   "name": "Jobe Bellingham",
+   "cap": false,
+   "ar": "جوب بيلينغهام"
+  },
+  {
+   "n": "8",
+   "pos": "MF",
+   "nat": "GER",
+   "name": "Felix Nmecha",
+   "cap": false,
+   "ar": "فيليكس نميشا"
+  },
+  {
+   "n": "9",
+   "pos": "FW",
+   "nat": "GUI",
+   "name": "Serhou Guirassy",
+   "cap": false,
+   "ar": "سيرهو جيراسي"
+  },
+  {
+   "n": "14",
+   "pos": "MF",
+   "nat": "GER",
+   "name": "Maximilian Beier",
+   "cap": false,
+   "ar": "مكسيمليان بيير"
+  },
+  {
+   "n": "17",
+   "pos": "MF",
+   "nat": "AUT",
+   "name": "Carney Chukwuemeka",
+   "cap": false,
+   "ar": "كارني تشوكويميكا"
+  },
+  {
+   "n": "18",
+   "pos": "MF",
+   "nat": "ENG",
+   "name": "Ethan Nwaneri",
+   "cap": false,
+   "ar": "إيثان نوانيري"
+  },
+  {
+   "n": "19",
+   "pos": "MF",
+   "nat": "GRE",
+   "name": "Konstantinos Karetsas",
+   "cap": false,
+   "ar": "كونستانتينوس كاريتساس"
+  },
+  {
+   "n": "20",
+   "pos": "MF",
+   "nat": "AUT",
+   "name": "Marcel Sabitzer",
+   "cap": false,
+   "ar": "مارسيل زابيتسر"
+  },
+  {
+   "n": "21",
+   "pos": "FW",
+   "nat": "POR",
+   "name": "Fábio Silva",
+   "cap": false,
+   "ar": "فابيو سيلفا"
+  },
+  {
+   "n": "22",
+   "pos": "DF",
+   "nat": "FRA",
+   "name": "Joane Gadou",
+   "cap": false,
+   "ar": "جوان غادو"
+  },
+  {
+   "n": "23",
+   "pos": "MF",
+   "nat": "GER",
+   "name": "Emre Can",
+   "cap": true,
+   "ar": "إمري تشان"
+  },
+  {
+   "n": "24",
+   "pos": "DF",
+   "nat": "SWE",
+   "name": "Daniel Svensson",
+   "cap": false,
+   "ar": "دانيال سفينسون"
+  },
+  {
+   "n": "25",
+   "pos": "MF",
+   "nat": "NED",
+   "name": "Joey Veerman",
+   "cap": false,
+   "ar": "جوي فيرمان"
+  },
+  {
+   "n": "26",
+   "pos": "DF",
+   "nat": "NOR",
+   "name": "Julian Ryerson",
+   "cap": false,
+   "ar": "جوليان رايرسون"
+  },
+  {
+   "n": "28",
+   "pos": "MF",
+   "nat": "ECU",
+   "name": "Justin Lerma",
+   "cap": false,
+   "ar": "Justin Lerma"
+  },
+  {
+   "n": "30",
+   "pos": "GK",
+   "nat": "GER",
+   "name": "Patrick Drewes",
+   "cap": false,
+   "ar": "باتريك دريفس"
+  },
+  {
+   "n": "31",
+   "pos": "GK",
+   "nat": "GER",
+   "name": "Silas Ostrzinski",
+   "cap": false,
+   "ar": "Silas Ostrzinski"
+  },
+  {
+   "n": "33",
+   "pos": "GK",
+   "nat": "GER",
+   "name": "Alexander Meyer",
+   "cap": false,
+   "ar": "أليكسندر ماير"
+  },
+  {
+   "n": "36",
+   "pos": "DF",
+   "nat": "BRA",
+   "name": "Kauã Prates",
+   "cap": false,
+   "ar": "Kauã Prates"
+  },
+  {
+   "n": "39",
+   "pos": "DF",
+   "nat": "ITA",
+   "name": "Filippo Mane",
+   "cap": false,
+   "ar": "Filippo Mane"
+  },
+  {
+   "n": "40",
+   "pos": "FW",
+   "nat": "ITA",
+   "name": "Samuele Inácio",
+   "cap": false,
+   "ar": "صامويل إيناسيو"
+  },
+  {
+   "n": "41",
+   "pos": "FW",
+   "nat": "USA",
+   "name": "Mathis Albert",
+   "cap": false,
+   "ar": "Mathis Albert"
+  },
+  {
+   "n": "44",
+   "pos": "MF",
+   "nat": "LUX",
+   "name": "Enzo dos Santos",
+   "cap": false,
+   "ar": "Enzo dos Santos"
+  },
+  {
+   "n": "45",
+   "pos": "MF",
+   "nat": "GRE",
+   "name": "Giannis Konstantelias",
+   "cap": false,
+   "ar": "يانيس كونستانتيلياس"
+  },
+  {
+   "n": "48",
+   "pos": "MF",
+   "nat": "GER",
+   "name": "Mussa Kaba",
+   "cap": false,
+   "ar": "Mussa Kaba"
+  },
+  {
+   "n": "49",
+   "pos": "DF",
+   "nat": "ITA",
+   "name": "Luca Reggiani",
+   "cap": false,
+   "ar": "Luca Reggiani"
+  }
+ ]
+}
